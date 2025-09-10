@@ -1,0 +1,180 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background: #f5fafd;
+  color: #0e3d94;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  background: #fff;
+  border-bottom: 1px solid #ccc;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 22px;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+}
+
+.nav-links li {
+  margin: 0 15px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #0e66ad;
+}
+
+.nav-buttons a {
+  margin-left: 10px;
+  text-decoration: none;
+  color: #0e66ad;
+}
+
+/* Hero */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 50px;
+}
+
+.hero-text h2 {
+  font-size: 28px;
+}
+
+.hero-text span {
+  color: #0a7a83;
+}
+
+.hero-buttons .btn,
+.hero-buttons .btn-outline {
+  display: inline-block;
+  margin: 10px 10px 0 0;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  
+  
+
+}
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 50px;
+  }
+
+.btn {
+  background: #0a7a83;
+  color: white;
+}
+
+.btn-outline {
+  border: 2px solid #0a7a83;
+  color: #0a7a83;
+}
+
+/* Sections */
+section {
+  padding: 60px 50px;
+  text-align: center;
+}
+
+
+.apropos
+ {
+  background: #0a7a83;
+  color: white;
+}
+
+/* Section Partenaires */
+.partners-list {
+  background: #aeeef3;   /* couleur de fond */
+  width: 100%;           /* largeur 100% */
+  padding: 60px 0;       /* un peu d’air autour */
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+
+/* Témoignages */
+.testimonials {
+  
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+}
+
+.testimonial {
+  background: #fff;
+  border: 3px solid #0a7a83;
+  padding: 20px;
+  border-radius: 15px;
+  width: 250px;
+}
+
+.testimonial img {
+  border-radius: 50%;
+}
+
+/* Contact */
+.contact form {
+    background: #0a7a83;
+    width: 100%;          /* largeur 100% */
+  padding: 80px 0;
+    
+  color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 1000px;
+  margin: auto;
+}
+.contact input {
+  width: 80%;
+}
+
+.contact input,
+.contact textarea {
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+   width: 80%;
+   
+   
+}
+
+/* Footer */
+footer {
+  background: #000a0c;
+  color: white;
+  padding: 50px 100px;
+  text-align: center;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.footer-content div {
+  width: 45%;
+}
